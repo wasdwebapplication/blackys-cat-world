@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://blackyscatworld.com/sitemap.xml
+Sitemap: https://blackyscatworld.pages.dev/sitemap.xml

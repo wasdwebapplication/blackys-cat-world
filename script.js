@@ -73,7 +73,7 @@ function speciesText(s) {
     "",
     `Status: ${statusInfo(s)}`,
     "",
-    `Source: Blacky's Cat World - https://blackyscatworld.com/pages/species.html?s=${s.slug}`
+    `Source: Blacky's Cat World - https://blackyscatworld.pages.dev/species/${s.slug}`
   ];
   return rows.filter(x => x !== "").join("\n");
 }
@@ -112,7 +112,7 @@ const pix = s => {
 
 /* ---------- Species data ---------- */
 const SPECIES = window.SPECIES_DATA || [];
-const spUrl = s => `${R}pages/species.html?s=${encodeURIComponent(s.slug)}`;
+const spUrl = s => `${R}species/${encodeURIComponent(s.slug)}`;
 async function getSpecies() {
   if (sb) {
     const { data } = await sb.from("species").select("*");
@@ -634,7 +634,7 @@ const pages = {
     if (rnd) rnd.onclick = () => { const s = all[Math.floor(Math.random() * all.length)]; if (s) location.href = spUrl(s); };
   },
   async species() {
-    const slug = new URLSearchParams(location.search).get("s");
+    const slug = new URLSearchParams(location.search).get("s") || document.body.dataset.species;
     const all = await getSpecies();
     const sorted = [...all].sort((a, b) => a.name.localeCompare(b.name));
     const sp = $("#sp"), heading = $("#sp-heading"), lede = $("#sp-lede"), crumb = $("#sp-crumb");
@@ -656,7 +656,7 @@ const pages = {
     }
     document.title = `${s.name}: Habitat, Diet, Facts and Conservation | Blacky's Cat World`;
     const canon = document.querySelector('link[rel="canonical"]');
-    if (canon) canon.setAttribute("href", `https://blackyscatworld.com/species/${s.slug}`);
+    if (canon) canon.setAttribute("href", `https://blackyscatworld.pages.dev/species/${s.slug}`);
     if (heading) heading.textContent = s.name;
     if (lede) lede.textContent = s.desc;
     if (crumb) crumb.textContent = s.cat === "wild" ? "Wild cat" : "Cat breed";
@@ -700,7 +700,7 @@ const pages = {
           <a class="btn sm" href="${R}pages/encyclopedia.html">Encyclopedia</a>
           <a class="btn ghost sm" href="${R}pages/species.html">All cats</a>
         </div>
-        <p class="print-credit">${esc(s.name)} (${esc(s.sci)}) — details from Blacky's Cat World, https://blackyscatworld.com/pages/species.html?s=${esc(s.slug)} · Created by WASD-Web Application &amp; Software Development · Cat photos from Wikimedia Commons.</p>
+        <p class="print-credit">${esc(s.name)} (${esc(s.sci)}) — details from Blacky's Cat World, https://blackyscatworld.pages.dev/species/${esc(s.slug)} · Created by WASD-Web Application &amp; Software Development · Cat photos from Wikimedia Commons.</p>
       </div>
     </div>
     ${related.length ? `<div class="related"><h2>More ${s.cat === "wild" ? "wild cats" : "cat breeds"} to meet</h2><div class="grid cards">${related.map(speciesCard).join("")}</div></div>` : ""}`;
