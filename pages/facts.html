@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fun Facts About Cats | Blacky's Cat World</title>
+<meta name="description" content="Real facts about cats, from nose prints to purr science. Blacky picks one at a time and changes expression with each fact.">
+<link rel="canonical" href="https://blackyscatworld.com/facts">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;800&family=Space+Mono&display=swap" rel="stylesheet">
+<link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Fun Facts About Cats","url":"https://blackyscatworld.com/facts","isPartOf":{"@type":"WebSite","name":"Blacky's Cat World","url":"https://blackyscatworld.com"}}</script>
+<link rel="stylesheet" href="../style.css?v=20261222-02">
+</head>
+<body data-page="facts" data-root="../">
+<a class="skip-link" href="#main">Skip to main content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="paw" viewBox="0 0 8 8"><rect x="0" y="2" width="2" height="2"/><rect x="3" y="0" width="2" height="2"/><rect x="6" y="2" width="2" height="2"/><rect x="2" y="4" width="4" height="2"/><rect x="1" y="5" width="6" height="2"/></symbol>
+  <symbol id="fish" viewBox="0 0 8 8"><rect x="1" y="3" width="4" height="2"/><rect x="2" y="2" width="2" height="4"/><rect x="5" y="2" width="1" height="1"/><rect x="5" y="5" width="1" height="1"/><rect x="6" y="1" width="1" height="2"/><rect x="6" y="5" width="1" height="2"/></symbol>
+  <symbol id="star" viewBox="0 0 8 8"><rect x="3" y="0" width="2" height="8"/><rect x="0" y="3" width="8" height="2"/></symbol>
+</defs></svg>
+
+<header class="nav" id="nav"></header>
+
+<main id="main">
+  <section class="sec cream page-hero" data-mood="curious" data-say="Did you know?" data-side="R">
+    <div class="wrap">
+      <p class="lab"><svg viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><use href="#star"/></svg>Fun facts</p>
+      <h1 class="rv">Facts about cats</h1>
+      <p class="lede rv">Real facts about cats, from nose prints to purr science. Blacky picks one at a time and changes expression with each fact.</p>
+      <div class="actions rv">
+        <a class="btn" href="encyclopedia.html">Explore the encyclopedia</a>
+        <a class="btn ghost" href="assistant.html">Ask Blacky a cat question</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec cream" aria-labelledby="stage-h" data-mood="curious" data-say="Pick a fact!" data-side="R">
+    <div class="wrap">
+      <p class="lab"><svg viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><use href="#paw"/></svg>01 — Fact of the moment</p>
+      <h2 id="stage-h" class="rv" style="margin-bottom:24px">Ask Blacky for a fact</h2>
+      <div class="fact-stage rv">
+        <img class="fact-face blacky" id="fact-face" src="../assets/blacky/curious.png" alt="Blacky, the pixel-art cat" width="170" height="156">
+        <div class="fact-copy">
+          <p class="bubble" id="fact-text" aria-live="polite">Did you know?</p>
+          <p class="meta" id="fact-n"></p>
+        </div>
+      </div>
+      <div class="chip-row rv">
+        <button class="btn" type="button" id="next-fact">Next fact</button>
+        <button class="btn ghost" type="button" data-meow>Say hi to Blacky</button>
+      </div>
+      <p class="muted rv" style="margin-top:16px;max-width:52ch">Every fact here is true. If you want to learn more about a specific cat, open the encyclopedia and search by name.</p>
+    </div>
+  </section>
+
+  <section class="sec pinkbg" aria-labelledby="list-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="lab"><svg viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><use href="#fish"/></svg>02 — All the facts</p>
+        <h2 id="list-h" class="rv">Every fact, one after another</h2>
+        <p class="lede rv">These facts are general cat knowledge. They help you notice more about the cats around you.</p>
+      </div>
+      <div class="grid facts-grid" id="facts-list"></div>
+    </div>
+  </section>
+
+  <section class="sec cream" aria-labelledby="jokes-h" data-mood="laughing" data-say="Have a laugh" data-side="L">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="lab"><svg viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><use href="#star"/></svg>03 — A cat joke</p>
+        <h2 id="jokes-h" class="rv">Blacky's joke corner</h2>
+      </div>
+      <div class="joke-box rv">
+        <p id="joke-text" aria-live="polite">Ready for a cat joke?</p>
+        <button class="btn ghost" type="button" id="next-joke">Another joke</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="sec dark" id="foot-section">
+  <div class="wrap">
+    <div class="foot-content">
+      <p class="foot-call">Curious minds welcome.</p>
+      <p class="foot-lede">Bring your favourite cat fact to the community and share it with other cat lovers.</p>
+      <div class="row"><p>Blacky's Cat World. Cat photos from Wikimedia Commons.</p><nav class="mono" aria-label="Footer"></nav></div>
+    </div>
+  </div>
+</footer>
+<script src="../data/facts.js?v=20261221-03"></script>
+<script src="../data/species.js?v=20261221-03"></script>
+<script src="../data/species_images.js?v=20261221-03"></script>
+<script src="../data/articles.js?v=20261222-02"></script>
+<script src="../data/memes.js?v=20261221-03"></script>
+<script src="../config.js?v=20261221-03"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.1/dist/umd/supabase.js"></script>
+<script src="../script.js?v=20261222-08" defer></script>
+</body>
+</html>

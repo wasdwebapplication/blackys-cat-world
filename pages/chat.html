@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Public Cat Chatroom | Blacky's Cat World</title>
+<meta name="description" content="Meet other cat lovers in the public chatroom. Ask a question, share a tip or simply say meow.">
+<link rel="canonical" href="https://blackyscatworld.com/chat">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;800&family=Space+Mono&display=swap" rel="stylesheet">
+<link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../style.css?v=20261222-02">
+</head>
+<body data-page="chat" data-root="../">
+<a class="skip-link" href="#main">Skip to main content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="paw" viewBox="0 0 8 8"><rect x="0" y="2" width="2" height="2"/><rect x="3" y="0" width="2" height="2"/><rect x="6" y="2" width="2" height="2"/><rect x="2" y="4" width="4" height="2"/><rect x="1" y="5" width="6" height="2"/></symbol>
+  <symbol id="fish" viewBox="0 0 8 8"><rect x="1" y="3" width="4" height="2"/><rect x="2" y="2" width="2" height="4"/><rect x="5" y="2" width="1" height="1"/><rect x="5" y="5" width="1" height="1"/><rect x="6" y="1" width="1" height="2"/><rect x="6" y="6" width="1" height="1"/></symbol>
+  <symbol id="star" viewBox="0 0 8 8"><rect x="3" y="0" width="2" height="8"/><rect x="0" y="3" width="8" height="2"/></symbol>
+</defs></svg>
+
+<header class="nav" id="nav"></header>
+
+<main id="main">
+  <section class="sec cream page-hero" data-mood="greeting" data-say="Say meow!" data-side="L">
+    <div class="wrap">
+      <p class="lab"><svg viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><use href="#fish"/></svg>Cat chatroom</p>
+      <h1 class="rv">Say meow to other cat lovers</h1>
+      <p class="lede rv">Share a small win, ask for advice or tell us what your cat did today. Keep it kind and keep it about cats.</p>
+      <div class="actions rv">
+        <a class="btn" href="community.html">Open the community</a>
+        <a class="btn ghost" href="encyclopedia.html">Browse cats</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec cream" aria-labelledby="chat-h">
+    <div class="wrap chat-shell">
+      <p class="lab"><svg viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><use href="#paw"/></svg>Live room</p>
+      <h2 id="chat-h" class="rv" style="font-size:clamp(28px,4vw,48px)">The cat room</h2>
+      <div class="chat" id="chat" aria-live="polite"><p class="muted" role="status">Loading messages...</p></div>
+      <form class="chat-form" id="cf">
+        <input id="cm" type="text" maxlength="300" aria-label="Write a chat message" placeholder="Write a message for the room" autocomplete="off" required>
+        <button class="btn" type="submit">Send</button>
+      </form>
+      <p id="chat-status" role="status" aria-live="polite"></p>
+      <p class="chat-note">Your display name is asked once and saved in this browser.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="sec dark" id="foot-section">
+  <div class="wrap">
+    <div class="foot-content">
+      <p class="foot-call">Bring a story.</p>
+      <p class="foot-lede">The chatroom is always open. Share a photo or a longer story in the community too.</p>
+      <div class="row"><p>Blacky's Cat World. Cat photos from Wikimedia Commons.</p><nav class="mono" aria-label="Footer"></nav></div>
+    </div>
+  </div>
+</footer>
+<script src="../data/facts.js?v=20261221-03"></script>
+<script src="../data/species.js?v=20261221-03"></script>
+<script src="../data/species_images.js?v=20261221-03"></script>
+<script src="../data/articles.js?v=20261222-02"></script>
+<script src="../data/memes.js?v=20261221-03"></script>
+<script src="../config.js?v=20261221-03"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.1/dist/umd/supabase.js"></script>
+<script src="../script.js?v=20261222-08" defer></script>
+</body>
+</html>

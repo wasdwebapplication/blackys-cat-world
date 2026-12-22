@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cat Games: Catch the Fish, Cat Memory and Cat Quiz | Blacky's Cat World</title>
+<meta name="description" content="Play free cat games in your browser: catch fish with Blacky, match pairs of cat photos, and test your cat knowledge in a quick quiz.">
+<link rel="canonical" href="https://blackyscatworld.com/games">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;800&family=Space+Mono&display=swap" rel="stylesheet">
+<link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../style.css?v=20261222-02">
+</head>
+<body data-page="games" data-root="../">
+<a class="skip-link" href="#main">Skip to main content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="paw" viewBox="0 0 8 8"><rect x="0" y="2" width="2" height="2"/><rect x="3" y="0" width="2" height="2"/><rect x="6" y="2" width="2" height="2"/><rect x="2" y="4" width="4" height="2"/><rect x="1" y="5" width="6" height="2"/></symbol>
+  <symbol id="fish" viewBox="0 0 8 8"><rect x="1" y="3" width="4" height="2"/><rect x="2" y="2" width="2" height="4"/><rect x="5" y="2" width="1" height="1"/><rect x="5" y="5" width="1" height="1"/><rect x="6" y="1" width="1" height="2"/><rect x="6" y="5" width="1" height="2"/></symbol>
+  <symbol id="star" viewBox="0 0 8 8"><rect x="3" y="0" width="2" height="8"/><rect x="0" y="3" width="8" height="2"/></symbol>
+</defs></svg>
+
+<header class="nav" id="nav"></header>
+
+<main id="main">
+  <section class="sec cream page-hero" data-mood="excited" data-say="Let's play!" data-side="R">
+    <div class="wrap">
+      <p class="lab"><svg viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><use href="#star"/></svg>Cat games</p>
+      <h1 class="rv">Play with Blacky</h1>
+      <p class="lede rv">Three small games, no download and no sign-up. Catch fish, test your memory with real cat photos, and see how much you know about cats.</p>
+      <div class="actions rv">
+        <a class="btn" href="#catch">Catch the fish</a>
+        <a class="btn ghost" href="#memory">Cat memory</a>
+        <a class="btn ghost" href="#quiz">Cat quiz</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec pinkbg" id="catch" aria-labelledby="catch-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="lab"><svg viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><use href="#fish"/></svg>01 — Catch the fish</p>
+        <h2 id="catch-h" class="rv">Fill Blacky's bowl</h2>
+        <p class="lede rv">Move the cat with your mouse, your finger, the arrow keys or the Left and Right buttons. Catch as many fish as you can in 30 seconds.</p>
+      </div>
+      <div class="game-shell rv">
+        <div class="game-hud">
+          <span>Score <b id="catch-score">0</b></span>
+          <span>Time <b id="catch-time">30</b>s</span>
+          <span>Best <b id="catch-best">0</b></span>
+          <button class="btn sm" id="catch-start" type="button">Start game</button>
+        </div>
+        <div class="catch-arena" id="catch-arena" tabindex="0" aria-label="Catch the fish game area. Use the arrow keys or move your pointer.">
+          <div class="catch-msg" id="catch-msg">Press "Start game". Then move your pointer or use the arrow keys to catch falling fish.</div>
+          <div class="catch-basket" id="catch-basket" aria-hidden="true"><img src="../assets/blacky/excited.png" alt="" width="96" height="88"></div>
+        </div>
+        <div class="catch-keys">
+          <button class="btn ghost sm" type="button" data-catch-move="-1" aria-label="Move left">◀ Left</button>
+          <button class="btn ghost sm" type="button" data-catch-move="1" aria-label="Move right">Right ▶</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec cream" id="memory" aria-labelledby="memory-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="lab"><svg viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><use href="#paw"/></svg>02 — Cat memory</p>
+        <h2 id="memory-h" class="rv">Match the cat pairs</h2>
+        <p class="lede rv">Turn over two cards at a time. Find all six pairs of cats with as few moves as you can.</p>
+      </div>
+      <div class="game-shell rv">
+        <div class="game-hud">
+          <span id="memory-status" aria-live="polite">Moves 0 · Pairs 0 of 6</span>
+          <button class="btn sm ghost" id="memory-reset" type="button">Shuffle again</button>
+        </div>
+        <div class="memory-grid" id="memory-grid"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec dark" id="quiz" data-mood="thinking" data-say="Quiz time!" data-side="L" aria-labelledby="quiz-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="lab"><svg viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><use href="#star"/></svg>03 — Cat quiz</p>
+        <h2 id="quiz-h" class="rv">How well do you know cats?</h2>
+        <p class="lede rv">Eight quick questions about cats big and small. Pick an answer and Blacky will tell you if you are right.</p>
+      </div>
+      <div class="quiz-card rv" id="quiz-card">
+        <div class="quiz-top"><span class="meta" id="quiz-progress">Question 1 of 8</span><span class="meta">Score <b id="quiz-score">0</b></span></div>
+        <h3 id="quiz-question">Loading question...</h3>
+        <div class="quiz-options" id="quiz-options"></div>
+        <p class="quiz-note" id="quiz-note" aria-live="polite"></p>
+        <div class="quiz-actions">
+          <button class="btn" id="quiz-next" type="button" hidden>Next question</button>
+          <button class="btn ghost" id="quiz-restart" type="button" hidden>Play again</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="sec dark" id="foot-section">
+  <div class="wrap">
+    <div class="foot-content">
+      <p class="foot-call">All played out?</p>
+      <p class="foot-lede">Meet the real cats behind the games, or share your own cat with the community.</p>
+      <div class="actions">
+        <a class="btn" href="encyclopedia.html">Explore the encyclopedia</a>
+        <a class="btn ghost" href="community.html">Open the community</a>
+      </div>
+      <div class="row"><p>Blacky's Cat World. Cat photos from Wikimedia Commons.</p><nav class="mono" aria-label="Footer"></nav></div>
+    </div>
+  </div>
+</footer>
+
+<script src="../data/facts.js?v=20261221-03"></script>
+<script src="../data/species.js?v=20261221-03"></script>
+<script src="../data/species_images.js?v=20261221-03"></script>
+<script src="../data/articles.js?v=20261222-02"></script>
+<script src="../data/memes.js?v=20261221-03"></script>
+<script src="../config.js?v=20261221-03"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.1/dist/umd/supabase.js"></script>
+<script src="../script.js?v=20261222-08" defer></script>
+<script src="../assets/games.js?v=20261221-03" defer></script>
+</body>
+</html>

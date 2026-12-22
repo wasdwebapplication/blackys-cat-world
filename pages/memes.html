@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trending Cat Memes: Viral Cats and Funny Human + Cat Moments | Blacky's Cat World</title>
+<meta name="description" content="Laugh at trending cat memes, viral human and cat moments, search the meme library, and jump to cat meme searches on Google and social media.">
+<link rel="canonical" href="https://blackyscatworld.com/memes">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;800&family=Space+Mono&display=swap" rel="stylesheet">
+<link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../style.css?v=20261222-02">
+</head>
+<body data-page="memes" data-root="../">
+<a class="skip-link" href="#main">Skip to main content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="paw" viewBox="0 0 8 8"><rect x="0" y="2" width="2" height="2"/><rect x="3" y="0" width="2" height="2"/><rect x="6" y="2" width="2" height="2"/><rect x="2" y="4" width="4" height="2"/><rect x="1" y="5" width="6" height="2"/></symbol>
+  <symbol id="fish" viewBox="0 0 8 8"><rect x="1" y="3" width="4" height="2"/><rect x="2" y="2" width="2" height="4"/><rect x="5" y="2" width="1" height="1"/><rect x="5" y="5" width="1" height="1"/><rect x="6" y="1" width="1" height="2"/><rect x="6" y="5" width="1" height="2"/></symbol>
+  <symbol id="star" viewBox="0 0 8 8"><rect x="3" y="0" width="2" height="8"/><rect x="0" y="3" width="8" height="2"/></symbol>
+</defs></svg>
+
+<header class="nav" id="nav"></header>
+
+<main id="main">
+  <section class="sec cream page-hero" data-mood="laughing" data-say="Meme time!" data-side="R">
+    <div class="wrap">
+      <p class="lab"><svg viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><use href="#star"/></svg>Cat memes</p>
+      <h1 class="rv">Trending cat memes</h1>
+      <p class="lede rv">Viral cats, funny human and cat moments, and the internet's favourite house rules. Search the meme shelf, copy a caption, then jump to the same search on Google and social media.</p>
+      <form class="search rv meme-search" id="meme-search" role="search">
+        <input id="meme-q" name="q" type="search" aria-label="Search cat memes" placeholder="Search memes: zoomies, box...">
+        <button class="btn" type="submit">Search memes</button>
+      </form>
+      <div class="chips rv meme-chips" role="group" aria-label="Filter memes by type">
+        <button class="chip on" type="button" data-meme-cat="">All memes</button>
+        <button class="chip" type="button" data-meme-cat="Cat memes">Cat memes</button>
+        <button class="chip" type="button" data-meme-cat="Human + cat">Human + cat</button>
+        <button class="chip" type="button" data-meme-cat="Work & study">Work &amp; study</button>
+        <button class="btn ghost sm" type="button" id="meme-clear">Clear</button>
+      </div>
+      <div class="trend-row rv">
+        <span class="meta">Trending now:</span>
+        <button class="trend-chip" type="button" data-trend="zoomies">zoomies</button>
+        <button class="trend-chip" type="button" data-trend="funny cats">funny cats</button>
+        <button class="trend-chip" type="button" data-trend="human and cat">human and cat</button>
+        <button class="trend-chip" type="button" data-trend="kitten">kitten</button>
+        <button class="trend-chip" type="button" data-trend="cat vs cucumber">cat vs cucumber</button>
+        <button class="trend-chip" type="button" data-trend="cat memes 2026">cat memes 2026</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec pinkbg" aria-labelledby="social-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="lab"><svg viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><use href="#fish"/></svg>Search everywhere</p>
+        <h2 id="social-h" class="rv">Take this search across the internet</h2>
+        <p class="lede rv">Type a meme, a cat or a trend above. Then press a button below. Each button opens a new tab with a public search on that site.</p>
+      </div>
+      <div class="social-search rv" id="social-search" role="group" aria-label="Search the query on other sites"></div>
+      <p class="note rv" id="social-note">These links open other websites. Blacky's Cat World does not control their content or their privacy rules.</p>
+    </div>
+  </section>
+
+  <section class="sec cream" aria-labelledby="meme-list-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="lab"><svg viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><use href="#paw"/></svg>Meme shelf</p>
+        <h2 id="meme-list-h" class="rv">Fresh from the cat side of the internet</h2>
+        <p class="meta rv" id="meme-count" role="status" aria-live="polite"></p>
+      </div>
+      <div class="meme-grid" id="meme-grid"></div>
+      <p class="empty-note" id="meme-empty" hidden>No memes match that search. Try "zoomies", "box" or "kitten", or clear the filter.</p>
+      <div class="actions rv">
+        <a class="btn" href="community.html">Share your own cat moment</a>
+        <a class="btn ghost" href="games.html">Play cat games</a>
+        <a class="btn ghost" href="encyclopedia.html">Meet the real cats</a>
+      </div>
+      <p class="note rv" style="margin-top:26px">Meme captions are original jokes written for Blacky's Cat World. Cat photos come from Wikimedia Commons and are used under their free licences. Trend badges are editorial labels, not live view counts.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="sec dark" id="foot-section">
+  <div class="wrap">
+    <div class="foot-content">
+      <p class="foot-call">Make the internet purr.</p>
+      <p class="foot-lede">Copy a caption, share a laugh or post your own cat to the community.</p>
+      <div class="actions">
+        <a class="btn" href="community.html">Open the community</a>
+        <a class="btn ghost" href="games.html">Play a game</a>
+      </div>
+      <div class="row"><p>Blacky's Cat World. Cat photos from Wikimedia Commons.</p><nav class="mono" aria-label="Footer"></nav></div>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script src="../data/facts.js?v=20261221-03"></script>
+<script src="../data/species.js?v=20261221-03"></script>
+<script src="../data/species_images.js?v=20261221-03"></script>
+<script src="../data/articles.js?v=20261222-02"></script>
+<script src="../data/memes.js?v=20261221-03"></script>
+<script src="../config.js?v=20261221-03"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.1/dist/umd/supabase.js"></script>
+<script src="../script.js?v=20261222-08" defer></script>
+</body>
+</html>

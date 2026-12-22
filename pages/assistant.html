@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blacky Explorer: Ask Blacky About Any Cat | Blacky's Cat World</title>
+<meta name="description" content="Ask Blacky about cat breeds, wild cats, endangered species, facts, jokes and community stories. He searches the encyclopedia, not a paid AI.">
+<link rel="canonical" href="https://blackyscatworld.com/assistant">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;800&family=Space+Mono&display=swap" rel="stylesheet">
+<link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Blacky Explorer","url":"https://blackyscatworld.com/assistant","isPartOf":{"@type":"WebSite","name":"Blacky's Cat World","url":"https://blackyscatworld.com"}}</script>
+<link rel="stylesheet" href="../style.css?v=20261222-02">
+</head>
+<body data-page="assistant" data-root="../">
+<a class="skip-link" href="#main">Skip to main content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="paw" viewBox="0 0 8 8"><rect x="0" y="2" width="2" height="2"/><rect x="3" y="0" width="2" height="2"/><rect x="6" y="2" width="2" height="2"/><rect x="2" y="4" width="4" height="2"/><rect x="1" y="5" width="6" height="2"/></symbol>
+  <symbol id="fish" viewBox="0 0 8 8"><rect x="1" y="3" width="4" height="2"/><rect x="2" y="2" width="2" height="4"/><rect x="5" y="2" width="1" height="1"/><rect x="5" y="5" width="1" height="1"/><rect x="6" y="1" width="1" height="2"/><rect x="6" y="5" width="1" height="2"/></symbol>
+  <symbol id="star" viewBox="0 0 8 8"><rect x="3" y="0" width="2" height="8"/><rect x="0" y="3" width="8" height="2"/></symbol>
+</defs></svg>
+
+<header class="nav" id="nav"></header>
+
+<main id="main">
+  <section class="sec cream page-hero" data-mood="greeting" data-say="Ask me anything!" data-side="R">
+    <div class="wrap">
+      <p class="lab"><svg viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><use href="#paw"/></svg>Blacky Explorer</p>
+      <h1 class="rv">Ask Blacky about any cat</h1>
+      <p class="lede rv">Blacky answers by searching the encyclopedia, not by using a paid AI. Ask about a breed, a wild cat, a fun fact, a joke or a community story.</p>
+      <div class="actions rv">
+        <a class="btn" href="encyclopedia.html">Open the encyclopedia</a>
+        <a class="btn ghost" href="community.html">Read community stories</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec cream" aria-labelledby="ai-stage-h" data-mood="greeting" data-say="Ask me anything" data-side="R">
+    <div class="wrap">
+      <p class="lab"><svg viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><use href="#star"/></svg>Ask Blacky</p>
+      <h2 id="ai-stage-h" class="rv" style="font-size:clamp(28px,4vw,48px)">Blacky is ready</h2>
+      <div class="ai-layout">
+        <aside class="ai-side rv">
+          <img class="ai-face blacky" id="ai-face" src="../assets/blacky/greeting.png" alt="Blacky, the pixel-art cat guide" width="280" height="257">
+          <p class="meta" id="ai-mood">Blacky is ready.</p>
+          <p class="meta">Ask away, then watch his expression change.</p>
+        </aside>
+        <div class="ai-main rv">
+          <div class="ai-log" id="ai-log" role="log" aria-live="polite" aria-label="Blacky Explorer conversation"></div>
+          <div class="ai-chips" id="ai-chips">
+            <button class="chip" type="button">Show me wild cats</button>
+            <button class="chip" type="button">What is the largest cat?</button>
+            <button class="chip" type="button">Show endangered cats</button>
+            <button class="chip" type="button">Tell me about Persian cats</button>
+            <button class="chip" type="button">Wanna hear a fun fact about cats?</button>
+            <button class="chip" type="button">Tell me a cat joke</button>
+          </div>
+          <form class="search" id="ai-form" role="search">
+            <input id="ai-q" type="search" aria-label="Ask Blacky" placeholder="Ask about a cat, a breed or a fact">
+            <button class="btn" type="submit">Ask</button>
+          </form>
+          <p class="muted" style="font-size:14px">Blacky picks the answer from the encyclopedia and the community articles you are already browsing.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="sec dark" id="foot-section">
+  <div class="wrap">
+    <div class="foot-content">
+      <p class="foot-call">No question is too small.</p>
+      <p class="foot-lede">From the smallest wild cat to the biggest roar, Blacky can point you to the right page.</p>
+      <div class="row"><p>Blacky's Cat World. Cat photos from Wikimedia Commons.</p><nav class="mono" aria-label="Footer"></nav></div>
+    </div>
+  </div>
+</footer>
+<script src="../data/facts.js?v=20261221-03"></script>
+<script src="../data/species.js?v=20261221-03"></script>
+<script src="../data/species_images.js?v=20261221-03"></script>
+<script src="../data/articles.js?v=20261222-02"></script>
+<script src="../data/memes.js?v=20261221-03"></script>
+<script src="../config.js?v=20261221-03"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.1/dist/umd/supabase.js"></script>
+<script src="../script.js?v=20261222-08" defer></script>
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cat Encyclopedia: All Cat Species, Breeds and Wild Cats | Blacky's Cat World</title>
+<meta name="description" content="Browse cat breeds, wild cats and endangered species. Search by name and see habitat, diet, lifespan and conservation status.">
+<link rel="canonical" href="https://blackyscatworld.com/encyclopedia">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;800&family=Space+Mono&display=swap" rel="stylesheet">
+<link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Cat Encyclopedia","url":"https://blackyscatworld.com/encyclopedia","isPartOf":{"@type":"WebSite","name":"Blacky's Cat World","url":"https://blackyscatworld.com"}}</script>
+<link rel="stylesheet" href="../style.css?v=20261222-02">
+</head>
+<body data-page="encyclopedia" data-root="../">
+<a class="skip-link" href="#main">Skip to main content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="paw" viewBox="0 0 8 8"><rect x="0" y="2" width="2" height="2"/><rect x="3" y="0" width="2" height="2"/><rect x="6" y="2" width="2" height="2"/><rect x="2" y="4" width="4" height="2"/><rect x="1" y="5" width="6" height="2"/></symbol>
+  <symbol id="fish" viewBox="0 0 8 8"><rect x="1" y="3" width="4" height="2"/><rect x="2" y="2" width="2" height="4"/><rect x="5" y="2" width="1" height="1"/><rect x="5" y="5" width="1" height="1"/><rect x="6" y="1" width="1" height="2"/><rect x="6" y="5" width="1" height="2"/></symbol>
+  <symbol id="star" viewBox="0 0 8 8"><rect x="3" y="0" width="2" height="8"/><rect x="0" y="3" width="8" height="2"/></symbol>
+</defs></svg>
+
+<header class="nav" id="nav"></header>
+
+<main id="main">
+  <section class="sec cream page-hero" data-mood="excited" data-say="So many cats!" data-side="R">
+    <div class="wrap">
+      <p class="lab"><svg viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><use href="#paw"/></svg>Cat encyclopedia</p>
+      <h1 class="rv">A cat encyclopedia written by cat lovers</h1>
+      <p class="lede rv">Browse every cat in the encyclopedia: popular breeds, wild cats and the endangered species that need our help. Search by name, filter by group or status, or let Blacky pick a random cat.</p>
+      <form class="search rv" id="enc-search" role="search">
+        <input id="q" name="q" type="search" aria-label="Search the encyclopedia" placeholder="Search by name, habitat or status">
+        <button class="btn" type="submit">Search</button>
+      </form>
+      <div class="filter-bar rv">
+        <div class="chips" role="group" aria-label="Filter by group">
+          <button class="chip cat-chip on" data-cat="" type="button">All cats</button>
+          <button class="chip cat-chip" data-cat="breed" type="button">Breeds</button>
+          <button class="chip cat-chip" data-cat="wild" type="button">Wild cats</button>
+        </div>
+        <select id="c" aria-label="Filter by group (select)" hidden>
+          <option value="">All cats</option><option value="breed">Breeds</option><option value="wild">Wild cats</option>
+        </select>
+        <select id="st" aria-label="Filter by conservation status"></select>
+        <button class="btn ghost sm" id="rnd" type="button">Surprise me</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec cream" aria-labelledby="list-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="lab"><svg viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><use href="#star"/></svg>Species</p>
+        <h2 id="list-h" class="rv">Every cat, A to Z</h2>
+        <p class="meta" id="cnt" role="status" aria-live="polite"></p>
+      </div>
+      <div class="grid cards" id="list"></div>
+      <p class="empty-note" id="empty" hidden>No cats match your search. Try a different name or remove a filter.</p>
+    </div>
+  </section>
+
+  <section class="sec dark" aria-labelledby="meet-h" data-mood="excited" data-say="Found it!" data-side="R">
+    <div class="wrap">
+      <p class="lab"><svg viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><use href="#paw"/></svg>Blacky's own entry</p>
+      <h2 id="meet-h" class="rv">Meet Blacky</h2>
+      <div class="blacky-meet rv">
+        <img class="blacky" src="../assets/blacky/neutral.png" alt="Pixel art of Blacky, a tabby cat" width="190" height="180">
+        <div>
+          <h3>Blacky</h3>
+          <p>The mascot of this cat world. A curious tabby with a lot to tell you about every other cat here.</p>
+          <dl class="bd-facts">
+            <dt>Favorite activity</dt><dd>Answering cat questions</dd>
+            <dt>Best trick</dt><dd>Mixing pixel art with motion</dd>
+            <dt>Catchphrase</dt><dd>“Did you know about…?”</dd>
+          </dl>
+        </div>
+      </div>
+      <p class="rv">Blacky keeps the encyclopedia company. Click the Blacky button on any page and he will help you find the cat, the fact or the fun you are looking for.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="sec dark" id="foot-section">
+  <div class="wrap">
+    <div class="foot-content">
+      <p class="foot-call">Pick a cat. Any cat.</p>
+      <p class="foot-lede">Open a species page for its photo, habitat, diet and conservation status.</p>
+      <div class="row"><p>Blacky's Cat World. Cat photos from Wikimedia Commons.</p><nav class="mono" aria-label="Footer"></nav></div>
+    </div>
+  </div>
+</footer>
+<script src="../data/facts.js?v=20261221-03"></script>
+<script src="../data/species.js?v=20261221-03"></script>
+<script src="../data/species_images.js?v=20261221-03"></script>
+<script src="../data/articles.js?v=20261222-02"></script>
+<script src="../data/memes.js?v=20261221-03"></script>
+<script src="../config.js?v=20261221-03"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.1/dist/umd/supabase.js"></script>
+<script src="../script.js?v=20261222-08" defer></script>
+</body>
+</html>

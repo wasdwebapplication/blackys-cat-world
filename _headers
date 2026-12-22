@@ -1,0 +1,123 @@
+/*
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+  Cross-Origin-Opener-Policy: same-origin
+  Content-Security-Policy: default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob: https://*.supabase.co; connect-src 'self' https://*.supabase.co wss://*.supabase.co; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests
+
+/keeper-307df298a0/*
+  X-Robots-Tag: noindex, nofollow
+  Cache-Control: no-store
+
+/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/index.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+/pages/*
+  Cache-Control: public, max-age=0, must-revalidate
+
+/species/*
+  Cache-Control: public, max-age=0, must-revalidate
+
+/encyclopedia
+  Cache-Control: public, max-age=0, must-revalidate
+
+/encyclopedia.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+/community
+  Cache-Control: public, max-age=0, must-revalidate
+
+/community.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+/chat
+  Cache-Control: public, max-age=0, must-revalidate
+
+/chat.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+/facts
+  Cache-Control: public, max-age=0, must-revalidate
+
+/facts.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+/assistant
+  Cache-Control: public, max-age=0, must-revalidate
+
+/assistant.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+/culture
+  Cache-Control: public, max-age=0, must-revalidate
+
+/culture.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+/memes
+  Cache-Control: public, max-age=0, must-revalidate
+
+/memes.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+/games
+  Cache-Control: public, max-age=0, must-revalidate
+
+/games.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+/terms
+  Cache-Control: public, max-age=0, must-revalidate
+
+/terms.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+/privacy
+  Cache-Control: public, max-age=0, must-revalidate
+
+/privacy.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+/species
+  Cache-Control: public, max-age=0, must-revalidate
+
+/species.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+/style.css
+  Cache-Control: public, max-age=86400
+
+/style-home-motion.css
+  Cache-Control: public, max-age=86400
+
+/script.js
+  Cache-Control: public, max-age=86400
+
+/blacky-home-motion.js
+  Cache-Control: public, max-age=86400
+
+/config.js
+  Cache-Control: public, max-age=86400
+
+/data/*
+  Cache-Control: public, max-age=86400
+
+/assets/community.js
+  Cache-Control: public, max-age=86400
+
+/assets/games.js
+  Cache-Control: public, max-age=86400
+
+/assets/images/*
+  Cache-Control: public, max-age=604800
+
+/assets/blacky/*
+  Cache-Control: public, max-age=604800
+
+/assets/icons/*
+  Cache-Control: public, max-age=604800

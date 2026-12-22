@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges" viewBox="0 0 560 517" role="img" aria-label="Pixel art of Blacky, a black cat" xmlns:c2pa="http://c2pa.org/manifest">
+  <defs>
+    <style>
+      @media (prefers-color-scheme: dark) {
+        .bg { fill: #241A20; }
+      }
+      @media (prefers-color-scheme: light), (not (prefers-color-scheme: dark)) {
+        .bg { fill: #FFF6E9; }
+      }
+    </style>
+  </defs>
+  <rect class="bg" width="560" height="517"/>
+  <image width="560" height="517" href="neutral.png" preserveAspectRatio="xMidYMid slice" style="image-rendering:pixelated"/>
+</svg>

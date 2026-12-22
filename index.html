@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cat Encyclopedia: Breeds, Wild Cats and Endangered Species | Blacky&#x27;s Cat World</title>
+<meta name="description" content="A free cat encyclopedia with facts on cat breeds, wild cats and endangered species, plus community articles, photos, games, memes and a public chatroom.">
+<link rel="canonical" href="https://blackyscatworld.com/">
+<meta property="og:site_name" content="Blacky's Cat World">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Cat Encyclopedia: Breeds, Wild Cats and Endangered Species | Blacky&#x27;s Cat World">
+<meta property="og:description" content="A free cat encyclopedia with facts on cat breeds, wild cats and endangered species, plus community articles, photos, games, memes and a public chatroom.">
+<meta property="og:url" content="https://blackyscatworld.com/">
+<meta property="og:image" content="https://blackyscatworld.com/assets/logo.svg">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","name":"Blacky's Cat World","url":"https://blackyscatworld.com","logo":"https://blackyscatworld.com/assets/logo.svg"},{"@type":"WebSite","name":"Blacky's Cat World","url":"https://blackyscatworld.com","potentialAction":{"@type":"SearchAction","target":"https://blackyscatworld.com/pages/encyclopedia.html?q={search_term_string}","query-input":"required name=search_term_string"}}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;800&family=Space+Mono&display=swap" rel="stylesheet">
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css?v=20261222-02">
+<link rel="stylesheet" href="style-home-motion.css?v=20261222-02">
+</head>
+<body data-page="home" data-root="">
+<a class="skip-link" href="#main">Skip to main content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="paw" viewBox="0 0 8 8"><rect x="0" y="2" width="2" height="2"/><rect x="3" y="0" width="2" height="2"/><rect x="6" y="2" width="2" height="2"/><rect x="2" y="4" width="4" height="2"/><rect x="1" y="5" width="6" height="2"/></symbol>
+  <symbol id="fish" viewBox="0 0 8 8"><rect x="1" y="3" width="4" height="2"/><rect x="2" y="2" width="2" height="4"/><rect x="5" y="2" width="1" height="1"/><rect x="5" y="5" width="1" height="1"/><rect x="6" y="1" width="1" height="2"/><rect x="6" y="5" width="1" height="2"/></symbol>
+  <symbol id="star" viewBox="0 0 8 8"><rect x="3" y="0" width="2" height="8"/><rect x="0" y="3" width="8" height="2"/></symbol>
+</defs></svg>
+
+<header class="nav" id="nav"></header>
+
+<div class="intro" id="intro" role="dialog" aria-modal="true" aria-labelledby="intro-title" hidden>
+  <div class="intro-card">
+    <img class="intro-logo" src="assets/logo.svg" alt="Blacky's Cat World logo" width="502" height="120">
+    <img class="intro-cat blacky" src="assets/blacky/neutral.png" alt="Pixel art of Blacky, a black cat" width="560" height="517">
+    <p class="tag">Meow</p>
+    <h2 id="intro-title">Welcome to Blacky's Cat World</h2>
+    <p class="intro-narrator" id="intro-narrator" aria-live="polite"></p>
+    <div class="intro-actions">
+      <button class="btn" type="button" id="intro-enter">Enter the site</button>
+      <button class="btn ghost" type="button" id="intro-skip">Skip intro</button>
+    </div>
+  </div>
+</div>
+
+<main id="main" data-mood="happy" data-say="mrrp" data-side="R">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-parallax" aria-hidden="true">
+      <div class="pr pr-a"><svg viewBox="0 0 8 8" shape-rendering="crispEdges"><use href="#paw"/></svg></div>
+      <div class="pr pr-b"><svg viewBox="0 0 8 8" shape-rendering="crispEdges"><use href="#fish"/></svg></div>
+      <div class="pr pr-c"><svg viewBox="0 0 8 8" shape-rendering="crispEdges"><use href="#star"/></svg></div>
+      <div class="pr pr-d"><svg viewBox="0 0 8 8" shape-rendering="crispEdges"><use href="#paw"/></svg></div>
+    </div>
+    <div class="hero-stage">
+      <div class="hero-copy">
+        <p class="tag">Meow. Welcome to Blacky's Cat World</p>
+        <h1 class="rv" id="hero-title">A cat encyclopedia written by cat lovers</h1>
+        <p class="lede rv">Meet 41 wild cats and 42 cat breeds, read true cat facts, laugh at fresh cat memes, play free games and share your own cat with the community. Blacky will help you find your way.</p>
+        <div class="acts rv">
+          <a class="btn" href="pages/encyclopedia.html">Explore all cats</a>
+          <a class="btn ghost" href="pages/memes.html">Cat memes</a>
+          <a class="btn ghost" href="pages/games.html">Play games</a>
+        </div>
+        <div class="search-wrap rv">
+          <form class="search" id="hero-q" role="search" autocomplete="off">
+            <input id="hq" name="q" type="search" aria-label="Search cats, memes, facts and pages" placeholder="Search cats, memes, facts, games...">
+            <button class="btn" type="submit">Search</button>
+          </form>
+          <div class="suggest" id="hero-suggest" role="region" aria-label="Search suggestions" aria-live="polite" hidden></div>
+        </div>
+        <div class="hero-quick rv" aria-label="Quick links">
+          <a href="pages/encyclopedia.html">All cats</a>
+          <a href="pages/memes.html">Trending memes</a>
+          <a href="pages/games.html">Games</a>
+          <a href="pages/community.html">Share a photo or story</a>
+          <a href="pages/facts.html">Fun facts</a>
+        </div>
+        <div class="hero-stats rv" aria-label="What is inside">
+          <div><b id="stat-cats">83</b><span>Cats to meet</span></div>
+          <div><b id="stat-facts">49</b><span>True cat facts</span></div>
+          <div><b id="stat-memes">20</b><span>Fresh cat memes</span></div>
+          <div><b id="stat-games">3</b><span>Games to play</span></div>
+        </div>
+      </div>
+      <div class="hero-blacky-wrap">
+        <div id="hero-blacky">
+          <img class="blacky hero-blacky" src="assets/blacky/happy.png" alt="Blacky, the pixel-art cat mascot" width="300" height="276">
+        </div>
+        <div class="stage">
+          <p class="bubble" data-type>Loading a cat fact...</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>83 cats to meet</span><i>✦</i><span>Every wild cat species</span><i>✦</i><span>Trending cat memes</span><i>✦</i><span>Free games</span><i>✦</i><span>Real cat facts</span><i>✦</i><span>Share your cat</span><i>✦</i>
+      <span>83 cats to meet</span><i>✦</i><span>Every wild cat species</span><i>✦</i><span>Trending cat memes</span><i>✦</i><span>Free games</span><i>✦</i><span>Real cat facts</span><i>✦</i><span>Share your cat</span><i>✦</i>
+    </div>
+  </div>
+
+  <!-- 01 EXPLORE -->
+  <section id="explore" class="sec cream rv-section" aria-labelledby="explore-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="lab"><svg viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><use href="#paw"/></svg>01 — Explore</p>
+        <h2 class="rv" id="explore-title">A few cats to start with</h2>
+        <p class="lede rv">From fluffy lap cats to clever hunters, here is a small pick of the breeds people share their homes with. Every card opens a full species page with photos, habitat, diet, character and a copy or PDF button.</p>
+      </div>
+      <div class="grid cards" id="featured"></div>
+      <div class="actions rv">
+        <a class="btn" href="pages/encyclopedia.html">Open the encyclopedia</a>
+        <a class="btn ghost" href="pages/encyclopedia.html?c=breed">Browse all 42 breeds</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 DISCOVER -->
+  <section id="discover" class="sec pinkbg rv-section" aria-labelledby="discover-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="lab"><svg viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><use href="#fish"/></svg>02 — Discover</p>
+        <h2 class="rv" id="discover-title">Wild cats of the world</h2>
+        <p class="lede rv">All 41 living wild cat species live in the encyclopedia, from the tiger to the tiny rusty-spotted cat. Here are four favourites. Open one to learn where it lives, what it eats and how it is doing.</p>
+      </div>
+      <div class="grid cards" id="wild"></div>
+      <div class="actions rv">
+        <a class="btn" href="pages/encyclopedia.html?c=wild">Explore all 41 wild cats</a>
+        <a class="btn ghost" href="pages/encyclopedia.html">See every cat</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 CAT MEMES -->
+  <section id="cat-memes" class="sec cream rv-section" aria-labelledby="memes-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="lab"><svg viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><use href="#star"/></svg>03 — Cat memes</p>
+        <h2 class="rv" id="memes-title">Trending cat memes</h2>
+        <p class="lede rv">Viral cats, funny human-and-cat moments and the jokes the internet tells every day. Copy a caption, save a photo, or jump straight to the same search on Google, YouTube, TikTok, Instagram and more.</p>
+      </div>
+      <div class="meme-row" id="home-memes"></div>
+      <div class="actions rv">
+        <a class="btn" href="pages/memes.html">Open the meme page</a>
+        <a class="btn ghost" href="pages/memes.html#social-h">Search all social media</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 GAMES -->
+  <section id="games" class="sec dark rv-section" aria-labelledby="games-title" data-mood="excited" data-say="Let's play!" data-side="L">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="lab"><svg viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><use href="#fish"/></svg>04 — Games</p>
+        <h2 class="rv" id="games-title">Play with Blacky</h2>
+        <p class="lede rv">Three quick games for a cat break. No download, no sign-up, and your best fish score is saved in your browser.</p>
+      </div>
+      <div class="grid game-teasers">
+        <a class="card game-teaser rv" href="pages/games.html#catch">
+          <div class="thumb"><img src="assets/images/games/catch-the-fish.webp" alt="Blacky the cat reaching for a goldfish under water" width="740" height="456" loading="lazy"></div>
+          <span class="tag">Arcade</span>
+          <h3>Catch the fish</h3>
+          <p class="meta">Move the cat and catch as many falling fish as you can in 30 seconds.</p>
+          <span class="teaser-go">Play now →</span>
+        </a>
+        <a class="card game-teaser rv" href="pages/games.html#memory">
+          <div class="thumb"><img src="assets/images/games/cat-memory.webp" alt="Blacky the cat peeking over cat memory cards" width="740" height="456" loading="lazy"></div>
+          <span class="tag">Memory</span>
+          <h3>Cat memory</h3>
+          <p class="meta">Turn over the cards and match six pairs of real cat photos.</p>
+          <span class="teaser-go">Play now →</span>
+        </a>
+        <a class="card game-teaser rv" href="pages/games.html#quiz">
+          <div class="thumb"><img src="assets/images/games/cat-quiz.webp" alt="Blacky the cat with a quiz clipboard" width="740" height="456" loading="lazy"></div>
+          <span class="tag">Quiz</span>
+          <h3>Cat quiz</h3>
+          <p class="meta">Eight quick questions about cats big and small. What is your score?</p>
+          <span class="teaser-go">Play now →</span>
+        </a>
+      </div>
+      <div class="actions rv">
+        <a class="btn" href="pages/games.html">Open the game room</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 COMMUNITY -->
+  <section id="community" class="sec cream rv-section" aria-labelledby="community-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="lab"><svg viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><use href="#star"/></svg>05 — Community</p>
+        <h2 class="rv" id="community-title">Stories, photos and cat lovers</h2>
+        <p class="lede rv">Read fresh articles from cat people around the world. Then pause on the gallery and enjoy a few favourite faces, each with a note on where the cat lives and why it matters.</p>
+      </div>
+      <h3 class="sub rv">Latest articles</h3>
+      <div class="grid cards" id="latest-articles"></div>
+      <h3 class="sub rv">Cat photographs</h3>
+      <div class="gal-grid rv" id="gallery"></div>
+      <div class="actions rv">
+        <a class="btn" href="pages/community.html">Share your cat</a>
+        <a class="btn ghost" href="pages/community.html#articles">Read all articles</a>
+        <a class="btn ghost" href="pages/chat.html">Open the chatroom</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06 FUN FACTS -->
+  <section id="fun-facts" class="sec dark rv-section" aria-labelledby="facts-title" data-mood="curious" data-say="Did you know?" data-side="L">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="lab"><svg viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><use href="#star"/></svg>06 — Fun Facts</p>
+        <h2 class="rv" id="facts-title">Interesting facts about cats</h2>
+        <p class="lede rv">Blacky keeps a small book of true cat facts. Read one, then press for the next. Tap any fact card below to hear it from Blacky.</p>
+      </div>
+      <div class="fact-stage home-fact-stage rv">
+        <img class="fact-face blacky" id="fact-face" src="assets/blacky/curious.png" alt="" width="170" height="156">
+        <div class="fact-copy">
+          <p class="bubble" id="fact-text" aria-live="polite">Did you know?</p>
+          <p class="meta" id="fact-n"></p>
+          <button class="btn" type="button" id="next-fact">Next fact</button>
+        </div>
+      </div>
+      <div class="grid home-facts" id="home-funfacts"></div>
+      <div class="actions rv">
+        <a class="btn ghost" href="pages/facts.html">Every fun fact</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 07 BLACKY EXPLORER -->
+  <section id="blacky-section" class="sec pinkbg rv-section" aria-labelledby="blacky-title" data-mood="happy" data-say="Ask me!" data-side="R">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="lab"><svg viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><use href="#paw"/></svg>07 — Blacky Explorer</p>
+        <h2 class="rv" id="blacky-title">Meet Blacky, your cat guide</h2>
+      </div>
+      <div class="explorer-card rv">
+        <img class="explorer-face blacky" src="assets/blacky/neutral.png" alt="Blacky, the pixel-art cat guide" width="280" height="259">
+        <div class="explorer-copy">
+          <p>Ask Blacky about any cat. Blacky searches this site and answers with cards, fun facts and jokes. You can find the Blacky button at the bottom right of every page.</p>
+          <div class="actions">
+            <a class="btn" href="pages/assistant.html">Open Blacky AI Assistant</a>
+            <a class="btn ghost" href="pages/culture.html">Cats in human culture</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="sec dark" id="foot-section">
+  <div class="wrap">
+    <div class="lab"><svg viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><use href="#paw"/></svg>Community invitation</div>
+    <div class="foot-content">
+      <p class="foot-call rv">Come in, cat lover.</p>
+      <p class="foot-lede rv">Share a photo, write a story or ask Blacky a question. There is a warm spot by the fire for every cat person here.</p>
+      <div class="actions rv">
+        <a class="btn" href="pages/community.html">Join the community</a>
+        <a class="btn ghost" href="pages/encyclopedia.html">Explore the encyclopedia</a>
+      </div>
+      <div class="row">
+        <p>Blacky's Cat World. Cat photos from Wikimedia Commons.</p>
+        <nav class="mono" aria-label="Footer"></nav>
+      </div>
+    </div>
+    <div class="foot-parallax" aria-hidden="true">
+      <div class="pr pr-a"><svg viewBox="0 0 8 8" shape-rendering="crispEdges"><use href="#paw"/></svg></div>
+      <div class="pr pr-b"><svg viewBox="0 0 8 8" shape-rendering="crispEdges"><use href="#fish"/></svg></div>
+      <div class="pr pr-c"><svg viewBox="0 0 8 8" shape-rendering="crispEdges"><use href="#star"/></svg></div>
+    </div>
+  </div>
+</footer>
+
+<script src="data/facts.js?v=20261221-03"></script>
+<script src="data/species.js?v=20261221-03"></script>
+<script src="data/species_images.js?v=20261221-03"></script>
+<script src="data/articles.js?v=20261222-02"></script>
+<script src="data/memes.js?v=20261221-03"></script>
+<script src="config.js?v=20261221-03"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.1/dist/umd/supabase.js"></script>
+<script src="script.js?v=20261222-08" defer></script>
+<script defer src="blacky-home-motion.js?v=20261221-03"></script>
+</body>
+</html>

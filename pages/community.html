@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Community &amp; Articles | Blacky&#39;s Cat World</title>
+<meta name="description" content="Share a cat moment or story with a photo, read community-written cat care, behaviour and wildlife articles, and connect with cat lovers.">
+<link rel="canonical" href="https://blackyscatworld.com/community">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;800&family=Space+Mono&display=swap" rel="stylesheet">
+<link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../style.css?v=20261222-02">
+</head>
+<body data-page="community" data-root="../">
+<a class="skip-link" href="#main">Skip to main content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="paw" viewBox="0 0 8 8"><rect x="0" y="2" width="2" height="2"/><rect x="3" y="0" width="2" height="2"/><rect x="6" y="2" width="2" height="2"/><rect x="2" y="4" width="4" height="2"/><rect x="1" y="5" width="6" height="2"/></symbol>
+  <symbol id="fish" viewBox="0 0 8 8"><rect x="1" y="3" width="4" height="2"/><rect x="2" y="2" width="2" height="4"/><rect x="5" y="2" width="1" height="1"/><rect x="5" y="5" width="1" height="1"/><rect x="6" y="1" width="1" height="2"/><rect x="6" y="5" width="1" height="2"/></symbol>
+  <symbol id="star" viewBox="0 0 8 8"><rect x="3" y="0" width="2" height="8"/><rect x="0" y="3" width="8" height="2"/></symbol>
+</defs></svg>
+
+<header class="nav" id="nav"></header>
+
+<main id="main">
+  <section class="sec cream page-hero" data-mood="in-love" data-say="Share a cat!" data-side="R">
+    <div class="wrap community-top">
+      <div>
+        <p class="lab"><svg viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><use href="#star"/></svg>Community</p>
+        <h1 class="rv">Community stories and cat photos</h1>
+        <p class="lede rv">Share a cat photo or tell a longer story. Everything here is written and posted by visitors. Like posts, reply to them, and join the conversation. No traditional account registration is needed.</p>
+        <div class="tabs rv" role="tablist" aria-label="Community sections">
+          <button type="button" id="tab-btn-feed" class="tab-btn on" role="tab" aria-selected="true" aria-controls="feed-panel" data-tab="feed">Share &amp; photo feed</button>
+          <button type="button" id="tab-btn-articles" class="tab-btn" role="tab" aria-selected="false" aria-controls="articles" data-tab="articles">Community articles</button>
+        </div>
+      </div>
+      <div class="comm-note rv">
+        <img id="comm-blacky-img" class="blacky" src="../assets/blacky/in-love.png" alt="Blacky feeling in love with community photos" width="160" height="147">
+        <div>
+          <b>Blacky's community note</b>
+          <p id="comm-blacky-note">"I adore every community photo and story you share! Use one form to post a photo caption or a full cat story."</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="feed-panel" class="sec cream" role="tabpanel" aria-labelledby="tab-btn-feed">
+    <div class="wrap community-layout">
+      <div class="community-main">
+        <form id="post-form" class="card post-form">
+          <h2>Share a cat moment or story</h2>
+          <p class="meta">One form for both: add a photo with a short caption, or write a full cat story. Leave the photo empty for a text-only story.</p>
+          <div class="field-row">
+            <label class="field-label" for="post-author">Your display name
+              <input id="post-author" type="text" required maxlength="24" placeholder="Your display name (e.g. Mac)" autocomplete="nickname">
+            </label>
+            <label class="field-label" for="post-photo">Choose a file
+              <input id="post-photo" type="file" accept="image/jpeg,image/png,image/webp">
+            </label>
+          </div>
+          <div class="sample-block">
+            <p class="meta">No photo handy? Pick one of these beautiful cat photos instead:</p>
+            <div class="sample-picks" id="post-samples" role="group" aria-label="Pick a sample cat photo">
+              <button class="sample-pick" type="button" data-src="../assets/images/gallery-tabby.jpg" data-alt="A tabby cat resting in warm light"><img src="../assets/images/gallery-tabby.jpg" alt="" width="160" height="120" loading="lazy"><span>Warm tabby</span></button>
+              <button class="sample-pick" type="button" data-src="../assets/images/gallery-kitten.jpg" data-alt="A small kitten looking at the camera"><img src="../assets/images/gallery-kitten.jpg" alt="" width="160" height="120" loading="lazy"><span>Curious kitten</span></button>
+              <button class="sample-pick" type="button" data-src="../assets/images/gallery-black.jpg" data-alt="A black cat with bright eyes"><img src="../assets/images/gallery-black.jpg" alt="" width="160" height="120" loading="lazy"><span>Bright-eyed black cat</span></button>
+              <button class="sample-pick" type="button" data-src="../assets/images/gallery-calico.jpg" data-alt="A calico cat with three coat colours"><img src="../assets/images/gallery-calico.jpg" alt="" width="160" height="120" loading="lazy"><span>Calico charm</span></button>
+              <button class="sample-pick" type="button" data-src="../assets/images/species/persian-cat.jpg" data-alt="A fluffy Persian cat"><img src="../assets/images/species/persian-cat.jpg" alt="" width="160" height="120" loading="lazy"><span>Fluffy Persian</span></button>
+              <button class="sample-pick" type="button" data-src="../assets/images/species/maine-coon.jpg" data-alt="A large Maine Coon cat"><img src="../assets/images/species/maine-coon.jpg" alt="" width="160" height="120" loading="lazy"><span>Gentle giant</span></button>
+            </div>
+            <div class="post-preview" id="post-preview-wrap" hidden>
+              <img id="post-preview" alt="Selected cat photo preview" width="400" height="260">
+              <button type="button" class="btn ghost sm" id="post-preview-clear">Remove photo</button>
+            </div>
+          </div>
+          <label class="field-label" for="post-caption">Caption or story
+            <textarea id="post-caption" required rows="4" maxlength="1000" placeholder="Write a caption or tell the whole story about this cat..."></textarea>
+          </label>
+          <div class="form-foot">
+            <span id="hint" class="meta">Auto-resized and WebP-optimized on upload (max 2 MB). Sample photos are welcome.</span>
+          </div>
+          <div class="post-progress" id="post-progress" role="progressbar" aria-label="Post progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" hidden><span id="post-progress-bar"></span></div>
+          <div class="form-foot">
+            <span class="meta" id="post-msg" role="status" aria-live="polite"></span>
+            <button type="submit" class="btn" id="post-submit"><span id="post-submit-label">Post to community</span></button>
+          </div>
+        </form>
+        <div id="posts-feed" class="posts-feed"><p class="empty-note" role="status">Loading posts...</p></div>
+      </div>
+
+      <aside class="community-side">
+        <div class="card guidelines">
+          <h3>How sharing works</h3>
+          <ol class="how-list">
+            <li>Pick a photo file, or choose a sample cat photo above.</li>
+            <li>Write a short caption or a longer story.</li>
+            <li>Press <b>Post to community</b> and watch the progress bar.</li>
+          </ol>
+          <p>The same button posts your cat moment or your story to the public feed.</p>
+        </div>
+        <div class="card guidelines">
+          <h3>Community guidelines</h3>
+          <p>Be kind, credit photographers, and report any spam or inappropriate content for moderator review. Share only photos you own or the sample photos offered here.</p>
+          <a class="btn sm" href="chat.html">Join the live chatroom</a>
+          <a class="btn sm ghost" href="memes.html">See trending cat memes</a>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <div id="articles" class="sec cream" role="tabpanel" aria-labelledby="tab-btn-articles" hidden>
+    <div class="wrap">
+      <h2 class="sr-only">Community articles</h2>
+      <p class="lab"><svg viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><use href="#paw"/></svg>Community articles</p>
+      <p class="note">Every article here comes from a visitor. Open one to read it, like it and write a reply. Press “Share &amp; photo feed” above to add your own cat photo or story.</p>
+      <div id="articles-grid" class="grid article-grid"></div>
+    </div>
+  </div>
+</main>
+
+<footer class="sec dark" id="foot-section">
+  <div class="wrap">
+    <div class="foot-content">
+      <p class="foot-call">Share your cat with the world.</p>
+      <p class="foot-lede">Post a photo, tell a story or reply to another cat lover. Every kind voice makes this place warmer.</p>
+      <div class="row"><p>Blacky's Cat World. Cat photos from Wikimedia Commons.</p><nav class="mono" aria-label="Footer"></nav></div>
+    </div>
+  </div>
+</footer>
+
+<div id="read-modal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="read-title">
+  <article class="modal-card read-card">
+    <div class="read-top">
+      <span id="read-cat" class="tag"></span>
+      <button id="read-close" type="button" class="btn ghost sm">Close</button>
+    </div>
+    <h2 id="read-title">Article</h2>
+    <p id="read-meta" class="meta"></p>
+    <img id="read-img" hidden src="../assets/images/gallery-tabby.jpg" alt="">
+    <div id="read-body" class="read-body"></div>
+    <div class="read-reactions">
+      <button id="read-like" class="like-btn" type="button" aria-pressed="false">♥ <span>0</span> likes</button>
+      <span class="meta" id="read-reply-count"></span>
+    </div>
+    <div id="read-comments" class="post-comments"></div>
+    <form id="read-form" class="cform">
+      <input id="read-reply" name="t" type="text" required maxlength="500" aria-label="Write a reply" placeholder="Write a reply">
+      <button type="submit">Reply</button>
+    </form>
+  </article>
+</div>
+
+<script src="../data/facts.js?v=20261221-03"></script>
+<script src="../data/species.js?v=20261221-03"></script>
+<script src="../data/species_images.js?v=20261221-03"></script>
+<script src="../data/articles.js?v=20261222-02"></script>
+<script src="../data/memes.js?v=20261221-03"></script>
+<script src="../config.js?v=20261221-03"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.1/dist/umd/supabase.js"></script>
+<script src="../assets/community.js?v=20261222-03"></script>
+<script src="../script.js?v=20261222-08" defer></script>
+</body>
+</html>
